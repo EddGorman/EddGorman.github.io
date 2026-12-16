@@ -1,7 +1,7 @@
 ---
 title: "Other Projects"
 layout: project
-image: "/assets/images/project_images/testGif.gif"
+image: "/assets/images/project_images/QuirkSquare-300x300.png"
 thumb_alt: "Alt text for image"
 excerpt: "Some other projects and prototypes I've worked on in the past"
 category: "Games"
